@@ -1,0 +1,138 @@
+@media (max-width: 1199px)
+{
+    /*---------------
+        Main styles
+    ---------------*/
+    ._marg
+    {
+        margin-top: 100px;
+        padding-top: 100px;
+    }
+
+
+
+    /*---------------
+		Page head
+	---------------*/
+
+
+
+    /*----------------
+		Typography
+	----------------*/
+
+
+
+    /*------------
+		Header
+	------------*/
+
+    /*------------
+		Btns
+	------------*/
+
+
+
+    /*-----------------
+		Main section
+	-----------------*/
+    .first-section + ._marg
+    {
+        margin-top: 70px;
+    }
+
+    .first-section__box
+    {
+        width: 100%;
+        max-width: none;
+    }
+
+    .first-section__banner
+    {
+        width: calc(100% + 20px);
+        max-width: none;
+        margin-top: 40px;
+        margin-left: -20px;
+    }
+
+    .first-section__banner-img
+    {
+        min-height: 1px;
+        padding-bottom: 57.3%;
+
+        border-radius: 100px 0 0 100px;
+    }
+
+    .first-section__banner-img img
+    {
+        object-position: 50% 64%;
+    }
+
+
+
+    .main-info__sector
+    {
+        margin-top: -40px;
+        padding-top: 0;
+    }
+
+    .main-info__image
+    {
+        margin-top: 40px;
+    }
+
+    .main-info__image-img
+    {
+        min-height: 400px;
+    }
+
+
+    .about__head
+    {
+        margin: 0 0;
+        padding-right: 30px;
+        padding-left: 30px;
+    }
+
+    .about__items
+    {
+        margin-left: -70px;
+    }
+
+    .about__item
+    {
+        margin-left: 70px;
+    }
+
+    .about__important::before
+    {
+        left: 14px;
+    }
+
+
+
+    .about__image-img
+    {
+        min-height: 400px;
+    }
+
+
+    .how-play__flex
+    {
+        margin-right: 0;
+        margin-left: 0;
+        padding-right: 30px;
+        padding-left: 30px;
+    }
+
+
+
+    /*------------
+		Footer
+	------------*/
+
+
+    /*------------
+		Modal
+	------------*/
+}
